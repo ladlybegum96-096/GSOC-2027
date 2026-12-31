@@ -1,3 +1,4 @@
+
 # GSoC 2027 Preparation
 
 ## About
@@ -15,3 +16,5 @@ and preparing for Google Summer of Code 2027.
 - Understand open-source projects
 - Make meaningful contributions
 - Participate in GSoC 2027
+# GSOC-2027
+My Google Summer of Code 2027 preparation journey
